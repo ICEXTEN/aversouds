@@ -1,0 +1,201 @@
+
+import { Track, Collective, Course, Artist, Album } from './types';
+
+export const GENRES = ['Всі', 'Phonk', 'Cloud Rap', 'Techno', 'Indie', 'Hyperpop', 'Lo-fi', 'Metal'];
+
+export const MOCK_ARTISTS: Artist[] = [
+  { id: 'a1', name: 'KORDHELL', avatar: 'https://picsum.photos/seed/kord/400/400', coverUrl: 'https://picsum.photos/seed/kordc/1200/400', followers: 1250000, bio: 'Phonk legend from UK.', email: 'kordhell@aver.sound' },
+  { id: 'a2', name: 'DVRST', avatar: 'https://picsum.photos/seed/dvrst/400/400', coverUrl: 'https://picsum.photos/seed/dvrstc/1200/400', followers: 890000, bio: 'Atmospheric phonk producer known for "Close Eyes".', email: 'dvrst@aver.sound' },
+  { id: 'a3', name: 'SHADXWBXRN', avatar: 'https://picsum.photos/seed/shadow/400/400', coverUrl: 'https://picsum.photos/seed/shadowc/1200/400', followers: 450000, bio: 'Aggressive drift phonk.', email: 'shadow@aver.sound' },
+];
+
+export const MOCK_TRACKS: Track[] = [
+  {
+    id: 't1',
+    title: 'Close Eyes',
+    artist: 'DVRST',
+    genre: 'Phonk',
+    coverUrl: 'https://picsum.photos/seed/dvrst_track/600/600',
+    audioUrl: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3', // Placeholder audio for demo
+    duration: '6:12',
+    ownerEmail: 'dvrst@aver.sound'
+  },
+  {
+    id: 't2',
+    title: 'Murder In My Mind',
+    artist: 'KORDHELL',
+    genre: 'Phonk',
+    coverUrl: 'https://picsum.photos/seed/kordhell_track/600/600',
+    audioUrl: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3', // Placeholder audio for demo
+    duration: '7:05',
+    ownerEmail: 'kordhell@aver.sound'
+  }
+];
+
+export const MOCK_ALBUMS: Album[] = [
+  { id: 'al1', title: 'Psychics', artist: 'KORDHELL', coverUrl: 'https://picsum.photos/seed/al1/500/500', year: '2023' },
+  { id: 'al2', title: 'Dream Space', artist: 'DVRST', coverUrl: 'https://picsum.photos/seed/al2/500/500', year: '2022' },
+];
+
+export const MOCK_COLLECTIVES: Collective[] = [
+  { id: 'c1', name: 'Dark Side Union', logo: 'https://picsum.photos/seed/l1/200/200', description: 'Шукаємо нові таланти в стилі Phonk та Hardcore.', genre: 'Phonk', membersCount: 12, isClosed: true, ownerEmail: 'admin@aver.sound' },
+  { id: 'c2', name: 'Melodic Wave', logo: 'https://picsum.photos/seed/l2/200/200', description: 'Об’єднання для любителів атмосферної електроніки.', genre: 'Techno', membersCount: 8, isClosed: false, ownerEmail: 'techno@aver.sound' },
+];
+
+export const MOCK_COURSES: Course[] = [
+  {
+    id: '1',
+    title: 'Основи Phonk саунду',
+    description: 'Навчимо створювати жирні баси та атмосферні семпли.',
+    thumbnail: 'https://picsum.photos/seed/course1/800/450',
+    price: 'Безкоштовно',
+    tutor: 'KORDHELL',
+    tutorEmail: 'kordhell@aver.sound',
+    genre: 'Phonk'
+  },
+  {
+    id: '2',
+    title: 'Мастерінг для репу',
+    description: 'Як зробити так, щоб твій голос звучав як у зірок.',
+    thumbnail: 'https://picsum.photos/seed/course2/800/450',
+    price: '500 грн',
+    tutor: 'DVRST',
+    tutorEmail: 'dvrst@aver.sound',
+    genre: 'Cloud Rap'
+  }
+];
+
+export const TRANSLATIONS = {
+  uk: {
+    home: 'Головна',
+    search: 'Пошук',
+    collectives: 'Об’єднання',
+    liked: 'Улюблене',
+    playlists: 'Плейлисти',
+    settings: 'Налаштування',
+    logout: 'Вийти',
+    upload: 'Завантажити',
+    profile: 'Профіль',
+    language: 'Мова',
+    playback: 'Відтворення',
+    about: 'Про нас',
+    noTracks: 'Тут поки нічого немає. Будь першим!',
+    comments: 'Коментарі',
+    share: 'Поділитись',
+    addToPlaylist: 'Додати до плейлиста',
+    createPlaylist: 'Створити плейлист',
+    crossfade: 'Плавний перехід',
+    gapless: 'Грати наступну одразу',
+    eq: 'Еквалайзер',
+    seconds: 'сек',
+    artists: 'Виконавці',
+    courses: 'Курси',
+    follow: 'Підписатись',
+    following: 'Ви підписані',
+    topTracks: 'Найкращі треки',
+    albums: 'Альбоми',
+    applyToJoin: 'Подати заявку',
+    join: 'Приєднатися',
+    closed: 'Закрите',
+    open: 'Відкрите',
+  },
+  ru: {
+    home: 'Главная',
+    search: 'Поиск',
+    collectives: 'Объединения',
+    liked: 'Любимое',
+    playlists: 'Плейлисты',
+    settings: 'Настройки',
+    logout: 'Выйти',
+    upload: 'Загрузить',
+    profile: 'Профиль',
+    language: 'Язык',
+    playback: 'Воспроизведение',
+    about: 'О нас',
+    noTracks: 'Здесь пока ничего нет. Будь первым!',
+    comments: 'Комментарии',
+    share: 'Поделиться',
+    addToPlaylist: 'Добавить в плейлист',
+    createPlaylist: 'Создать плейлист',
+    crossfade: 'Плавный переход',
+    gapless: 'Играть следующую сразу',
+    eq: 'Эквалайзер',
+    seconds: 'сек',
+    artists: 'Исполнители',
+    courses: 'Курсы',
+    follow: 'Подписаться',
+    following: 'Вы подписаны',
+    topTracks: 'Лучшие треки',
+    albums: 'Альбомы',
+    applyToJoin: 'Подать заявку',
+    join: 'Присоединиться',
+    closed: 'Закрытое',
+    open: 'Открытое',
+  },
+  en: {
+    home: 'Home',
+    search: 'Search',
+    collectives: 'Collectives',
+    liked: 'Liked',
+    playlists: 'Playlists',
+    settings: 'Settings',
+    logout: 'Logout',
+    upload: 'Upload',
+    profile: 'Profile',
+    language: 'Language',
+    playback: 'Playback',
+    about: 'About Us',
+    noTracks: 'Nothing here yet. Be the first!',
+    comments: 'Comments',
+    share: 'Share',
+    addToPlaylist: 'Add to Playlist',
+    createPlaylist: 'Create Playlist',
+    crossfade: 'Crossfade',
+    gapless: 'Play next immediately',
+    eq: 'Equalizer',
+    seconds: 's',
+    artists: 'Artists',
+    courses: 'Courses',
+    follow: 'Follow',
+    following: 'Following',
+    topTracks: 'Top Tracks',
+    albums: 'Albums',
+    applyToJoin: 'Apply',
+    join: 'Join',
+    closed: 'Closed',
+    open: 'Open',
+  },
+  de: {
+    home: 'Startseite',
+    search: 'Suche',
+    collectives: 'Kollektive',
+    liked: 'Favoriten',
+    playlists: 'Playlists',
+    settings: 'Einstellungen',
+    logout: 'Abmelden',
+    upload: 'Hochladen',
+    profile: 'Profil',
+    language: 'Sprache',
+    playback: 'Wiedergabe',
+    about: 'Über uns',
+    noTracks: 'Noch nichts hier. Sei der Erste!',
+    comments: 'Kommentare',
+    share: 'Teilen',
+    addToPlaylist: 'Zur Playlist hinzufügen',
+    createPlaylist: 'Playlist erstellen',
+    crossfade: 'Überblendung',
+    gapless: 'Sofort weiterspielen',
+    eq: 'Equalizer',
+    seconds: 'sek',
+    artists: 'Künstler',
+    courses: 'Kurse',
+    follow: 'Folgen',
+    following: 'Gefolgt',
+    topTracks: 'Top-Tracks',
+    albums: 'Alben',
+    applyToJoin: 'Bewerben',
+    join: 'Beitreten',
+    closed: 'Geschlossen',
+    open: 'Offen',
+  }
+};

@@ -1,0 +1,7 @@
+{
+  "name": "AverSound",
+  "description": "A SoundCloud-inspired music platform with a dark aesthetic, featuring music discovery, artist collectives, and educational courses for beginners.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
